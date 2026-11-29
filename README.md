@@ -103,6 +103,7 @@
 | [1920-build-array-from-permutation](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1929-concatenation-of-array) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3693-climbing-stairs-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3693-climbing-stairs-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -118,6 +119,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1512-number-of-good-pairs](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1748-sum-of-unique-elements) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Math
 |  |
