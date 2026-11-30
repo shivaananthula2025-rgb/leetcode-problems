@@ -105,6 +105,7 @@
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
 | [3693-climbing-stairs-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3693-climbing-stairs-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
@@ -121,6 +122,7 @@
 | [1748-sum-of-unique-elements](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1748-sum-of-unique-elements) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
 ## Math
 |  |
 | ------- |
@@ -136,6 +138,7 @@
 | [1512-number-of-good-pairs](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1748-sum-of-unique-elements) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
 ## Bit Manipulation
 |  |
 | ------- |
