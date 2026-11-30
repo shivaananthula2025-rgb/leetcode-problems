@@ -106,6 +106,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3693-climbing-stairs-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3693-climbing-stairs-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
@@ -123,6 +124,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Math
 |  |
 | ------- |
@@ -131,6 +133,7 @@
 | [0509-fibonacci-number](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1512-number-of-good-pairs) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Counting
 |  |
 | ------- |
