@@ -106,6 +106,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3693-climbing-stairs-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3693-climbing-stairs-ii) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -124,6 +125,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3046-split-the-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3046-split-the-array) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Math
 |  |
@@ -146,6 +148,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0136-single-number) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Sliding Window
 |  |
 | ------- |
