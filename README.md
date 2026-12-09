@@ -9,6 +9,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Tree
@@ -57,6 +58,7 @@
 | [0392-is-subsequence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -212,6 +214,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1929-concatenation-of-array) |
 ## Greedy
@@ -270,6 +273,7 @@
 | [0392-is-subsequence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1768-merge-strings-alternately) |
