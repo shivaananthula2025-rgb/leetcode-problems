@@ -1,15 +1,16 @@
 class Solution:
     def backspaceCompare(self, s: str, t: str) -> bool:
-        a=""
-        b=""
+        l1=[]
+        l2=[]
         for i in s:
-            if i=="#":
-                a=a[:-1]
-            else:
-                a+=i
+            
+            if i!='#':
+                l1.append(i)
+            elif l1:
+                l1.pop()
         for i in t:
-            if i=="#":
-                b=b[:-1]
-            else:
-                b+=i
-        return a==b
+            if i!='#':
+                l2.append(i)
+            elif l2:
+                l2.pop()
+        return l1==l2
