@@ -58,6 +58,7 @@
 | [0392-is-subsequence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -133,6 +134,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [0567-permutation-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0567-permutation-in-string) |
 | [1207-unique-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1512-number-of-good-pairs) |
@@ -177,6 +179,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -275,6 +278,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
