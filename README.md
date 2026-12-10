@@ -12,6 +12,7 @@
 | [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -78,6 +79,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0707-design-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0707-design-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -290,6 +292,7 @@
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1768-merge-strings-alternately) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Quicksort
 |  |
 | ------- |
