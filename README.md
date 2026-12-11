@@ -8,6 +8,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
@@ -89,6 +90,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0155-min-stack) |
 | [0707-design-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0707-design-linked-list) |
 ## Array
 |  |
