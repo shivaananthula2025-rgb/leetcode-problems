@@ -8,6 +8,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
@@ -58,6 +59,7 @@
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
@@ -220,6 +222,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
