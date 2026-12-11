@@ -9,6 +9,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0844-backspace-string-compare) |
@@ -60,6 +61,7 @@
 | [0344-reverse-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
@@ -240,6 +242,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -250,6 +253,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
 ## Divide and Conquer
 |  |
