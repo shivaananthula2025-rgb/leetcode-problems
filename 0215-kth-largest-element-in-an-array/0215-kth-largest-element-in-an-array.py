@@ -6,10 +6,4 @@ class Solution(object):
         :type k: int
         :rtype: int
         """
-        q=[]
-        for i in nums:
-            q.append(-i)
-        h.heapify(q)
-        for i in range(k-1):
-            h.heappop(q)
-        return -h.heappop(q)
+        return h.nlargest(k,nums)[-1]
