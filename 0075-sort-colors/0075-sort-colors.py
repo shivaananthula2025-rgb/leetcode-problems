@@ -4,9 +4,18 @@ class Solution(object):
         :type nums: List[int]
         :rtype: None Do not return anything, modify nums in-place instead.
         """
-        for i in range(len(nums)-1):
-            for j in range(i+1,len(nums)):
-                if nums[i]>nums[j]:
-                    nums[i],nums[j]=nums[j],nums[i]
-        return nums
-        
+        b=[0]*3
+        for i in nums:
+            b[i]+=1
+        k=0
+        for i in range(len(b)):
+            while b[i]>0:
+                nums[k]=i
+                k+=1
+                b[i]-=1
+
+
+
+
+             
+                
