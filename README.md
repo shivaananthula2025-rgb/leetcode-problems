@@ -78,6 +78,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1768-merge-strings-alternately) |
+| [1859-sorting-the-sentence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -294,6 +295,7 @@
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1051-height-checker) |
+| [1859-sorting-the-sentence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1859-sorting-the-sentence) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -341,6 +343,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1051-height-checker) |
+| [1859-sorting-the-sentence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1859-sorting-the-sentence) |
 ## Graph Theory
 |  |
 | ------- |
