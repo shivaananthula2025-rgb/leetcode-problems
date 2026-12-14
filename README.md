@@ -81,10 +81,12 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Backtracking
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Linked List
 |  |
 | ------- |
@@ -200,6 +202,7 @@
 | ------- |
 | [0136-single-number](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0136-single-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Sliding Window
 |  |
 | ------- |
