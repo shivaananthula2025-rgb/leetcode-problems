@@ -130,6 +130,7 @@
 | [0704-binary-search](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0704-binary-search) |
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -292,6 +293,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
 | [0881-boats-to-save-people](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1051-height-checker) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -338,6 +340,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1051-height-checker) |
 ## Graph Theory
 |  |
 | ------- |
@@ -363,4 +366,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0215-kth-largest-element-in-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
