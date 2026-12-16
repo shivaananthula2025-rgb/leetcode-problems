@@ -18,6 +18,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2487-remove-nodes-from-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -111,6 +112,7 @@
 | [0707-design-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0707-design-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2487-remove-nodes-from-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2487-remove-nodes-from-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -260,6 +262,7 @@
 | [0143-reorder-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0143-reorder-list) |
 | [0394-decode-string](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0509-fibonacci-number) |
+| [2487-remove-nodes-from-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
 |  |
 | ------- |
@@ -289,6 +292,7 @@
 | ------- |
 | [0402-remove-k-digits](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [2487-remove-nodes-from-linked-list](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2487-remove-nodes-from-linked-list) |
 ## Divide and Conquer
 |  |
 | ------- |
