@@ -31,6 +31,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
@@ -47,6 +48,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
@@ -61,6 +63,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
@@ -316,6 +319,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
 ## Binary Search Tree
 |  |
