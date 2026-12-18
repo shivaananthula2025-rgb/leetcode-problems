@@ -19,11 +19,10 @@ class Solution(object):
             if curr.val>=x:
                 tail2.next=curr
                 tail2=tail2.next
-                curr=curr.next
             else:
                 tail1.next=curr
                 tail1=tail1.next
-                curr=curr.next
+            curr=curr.next
         tail2.next=None
         tail1.next=dummy2.next
         return dummy1.next
