@@ -52,6 +52,7 @@
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
+| [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
@@ -332,6 +333,7 @@
 | [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
+| [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -376,6 +378,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Matrix
@@ -408,8 +411,17 @@
 | ------- |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
