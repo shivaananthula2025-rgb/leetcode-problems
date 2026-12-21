@@ -96,6 +96,7 @@
 | [1859-sorting-the-sentence](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Backtracking
@@ -162,6 +163,7 @@
 | [1748-sum-of-unique-elements](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1929-concatenation-of-array) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -190,6 +192,7 @@
 | [1748-sum-of-unique-elements](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1748-sum-of-unique-elements) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -380,6 +383,7 @@
 | [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 | [1791-find-center-of-star-graph](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1791-find-center-of-star-graph) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Matrix
 |  |
@@ -412,10 +416,12 @@
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
