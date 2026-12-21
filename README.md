@@ -48,6 +48,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
@@ -328,6 +329,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
@@ -373,6 +375,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [1791-find-center-of-star-graph](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Matrix
@@ -404,6 +407,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
