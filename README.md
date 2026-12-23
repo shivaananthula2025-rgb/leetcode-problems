@@ -34,6 +34,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -54,6 +55,7 @@
 | [0210-course-schedule-ii](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0802-find-eventual-safe-states](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0802-find-eventual-safe-states) |
 | [0965-univalued-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0965-univalued-binary-tree) |
@@ -71,6 +73,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -468,4 +471,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0084-largest-rectangle-in-histogram) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
