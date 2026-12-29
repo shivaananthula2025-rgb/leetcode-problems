@@ -475,4 +475,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0543-diameter-of-binary-tree) |
+## Database
+|  |
+| ------- |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 <!---LeetCode Topics End-->
