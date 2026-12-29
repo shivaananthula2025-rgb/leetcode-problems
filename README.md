@@ -478,5 +478,6 @@
 ## Database
 |  |
 | ------- |
+| [0511-game-play-analysis-i](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0511-game-play-analysis-i) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/shivaananthula2025-rgb/leetcode-problems/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 <!---LeetCode Topics End-->
